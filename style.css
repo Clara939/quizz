@@ -1,0 +1,103 @@
+html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+    height: 100vh !important;
+    width: 100vw !important;
+    overflow-x: hidden !important;
+    background: linear-gradient(135deg, #94E8B4 0%, #72BDA3 50%, #5E8C61 100%) !important;
+    background-attachment: fixed !important;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: #3B322C;
+    line-height: 1.6;
+}
+
+
+#quiz {
+    background: rgba(255,255,255,0.95) !important;
+    backdrop-filter: blur(10px);
+    border-radius: 25px;
+    padding: clamp(1rem, 4vw, 1.5rem); /* Responsive padding */
+    margin: clamp(1rem, 5vw, 2rem) auto;
+    box-shadow: 0 20px 40px rgba(59,50,44,0.3);
+    border: 3px solid #4E6151;
+    max-width: 500px; /* Un peu plus large */
+    width: clamp(300px, 90vw, 95%); /* Largeur adaptative */
+}
+
+/* TITRES RESPONSIFS */
+#quiz h2, h1 {
+    text-align: center !important;
+    margin-bottom: clamp(1.5rem, 5vw, 2rem) !important;
+    color: #4E6151 !important;
+    font-size: clamp(1.5rem, 5vw, 1.8rem) !important;
+}
+
+/* LABELS RESPONSIFS */
+#quiz label {
+    display: block !important;
+    margin-bottom: clamp(1rem, 3vw, 1.5rem) !important;
+    padding: clamp(1rem, 3vw, 1.5rem) clamp(1rem, 3vw, 1.5rem) clamp(1rem, 3vw, 1.5rem) clamp(2rem, 5vw, 3rem) !important;
+    background: rgba(146, 233, 180, 0.95) !important;
+    border-left: 6px solid #5E8C61 !important;
+    border-radius: 15px !important;
+    transition: all 0.3s ease !important;
+    font-size: clamp(1rem, 3vw, 1.1rem);
+}
+
+#quiz label:hover {
+    background: rgba(114, 189, 163, 1) !important;
+    transform: translateX(10px) !important;
+    box-shadow: 0 5px 15px rgba(78, 97, 81, 0.3) !important;
+}
+
+/* BOUTON RESPONSIF */
+#submit {
+    display: block !important;
+    margin: clamp(1.5rem, 5vw, 2rem) auto 0 !important;
+    padding: clamp(0.8rem, 3vw, 1rem) clamp(2rem, 6vw, 2.5rem) !important;
+    background-color: #5E8C61 !important;
+    color: #3B322C !important;
+    border: none !important;
+    border-radius: 12px !important;
+    cursor: pointer !important;
+    font-size: clamp(1rem, 3vw, 1.1rem);
+    font-weight: 600;
+    transition: all 0.3s ease !important;
+    min-width: 120px;
+    text-align: center;
+}
+
+#submit:hover {
+    background-color: #5E8C61 !important;
+    color: #F0FFF8 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(94,140,97,0.4);
+}
+
+/* CONTAINER RESPONSIF */
+.container {
+    max-width: clamp(400px, 95vw, 800px) !important;
+    margin: 0 auto !important;
+    padding: 0 clamp(1rem, 5vw, 2rem);
+}
+
+/* MOBILE PREMIUM */
+@media (max-width: 480px) {
+    body { padding: 0.5rem; }
+
+    #quiz {
+        margin: 0.5rem;
+        width: calc(100vw - 1rem);
+        border-radius: 20px;
+    }
+
+    #quiz label {
+        padding: 1rem 1rem 1rem 2.5rem !important;
+        border-left-width: 5px !important;
+    }
+}
+
+/* TABLETTE */
+@media (min-width: 768px) {
+    body { padding: 2rem; }
+}
